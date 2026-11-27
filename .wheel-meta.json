@@ -1,0 +1,22 @@
+{
+  "wheel_id": 991,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-106",
+  "project": "childcare-services-australia-what-to-expect-9c7d5f23cf20b2b74ae",
+  "parent_t1_ref": "thechildcarenearme-152",
+  "node_role": "feeder",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare services australia what to expect",
+  "intended_url": "https://aumedia.neocities.org/childcare-services-australia-what-to-expect-9c7d5f23cf20b2b74ae/",
+  "tier": "T2",
+  "writeback_nonce": "956a9486be2a1038",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/thechildcarenearme-152/",
+      "anchor": "Childcare Services Australia: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
